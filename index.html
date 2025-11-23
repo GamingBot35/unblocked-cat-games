@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unblocked Cat Games</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#f7f7fb}
+    .wrap{max-width:980px;width:100%;padding:28px}
+    h1{margin:0 0 12px;font-size:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{background:#fff;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(30,30,60,.06);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px}
+    .icon{font-size:44px}
+    .desc{color:#555;font-size:14px}
+    footer{margin-top:18px;color:#777;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Unblocked Cat Games</h1>
+    <p class="desc">A small collection of lightweight, browser-first cat games that run locally (no build tools needed).</p>
+    <div class="grid">
+      <a class="card" href="games/catch-the-cat/index.html">
+        <div class="icon">🐱</div>
+        <strong>Catch The Cat</strong>
+        <div class="desc">Click the cat as it moves around to score points. Simple, fast, and playable everywhere.</div>
+      </a>
+      <a class="card" href="games/cat-runner/index.html">
+        <div class="icon">🏃‍♂️🐱</div>
+        <strong>Cat Runner</strong>
+        <div class="desc">A tiny endless runner — jump to avoid obstacles and survive as long as you can.</div>
+      </a>
+    </div>
+    <footer>Open `index.html` in a browser or run a quick local server: <code>python3 -m http.server</code></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:linear-gradient(180deg,#fff,#f2f6ff);min-height:100vh}
+.container{max-width:820px;margin:28px auto;padding:18px}
+#play-area{position:relative;height:420px;border-radius:12px;background:#fff;border:2px dashed #e4e8f7;overflow:hidden}
+#cat{position:absolute;background:transparent;border:0;font-size:48px;cursor:pointer;transform:translate(-50%,-50%)}
+.hud{margin-top:12px;font-size:18px;color:#333}
+.controls{margin-top:8px}
+.controls a{color:#0a66ff;text-decoration:none}
